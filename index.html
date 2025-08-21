@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ruleta Formador Jose Rodrigo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="canvas-container">
+            <canvas id="ruleta" width="500" height="500"></canvas>
+            <div id="flecha"></div>
+        </div>
+        <div class="control-panel">
+            <h3>Agregar nombres</h3>
+            <textarea id="nombresTextarea" rows="10" placeholder="Escribe o pega los nombres, uno por línea"></textarea>
+            <button onclick="agregarNombresMasivo()">Agregar todos</button>
+            <ul id="listaNombres"></ul>
+            <button id="girarBtn" onclick="girarRuleta()">🎲 Girar</button>
+            <p id="resultado"></p>
+        </div>
+    </div>
+    <audio id="sonidoGiro" src="Audio Ruleta.mp3" preload="auto"></audio>
+    <script src="script.js"></script>
+</body>
+</html>

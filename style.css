@@ -1,0 +1,81 @@
+
+body {
+    font-family: sans-serif;
+    background: url("Ruleta Jose.png") no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.canvas-container {
+    position: relative;
+}
+
+#flecha {
+    position: absolute;
+    top: 150px;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-bottom: 120px solid rgb(255, 153, 0);
+    transform: translateX(-50%);
+    z-index: 10;
+}
+
+.control-panel {
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+textarea {
+    padding: 8px;
+    font-size: 16px;
+    width: 100%;
+    resize: vertical;
+}
+
+button {
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #007acc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+#listaNombres {
+    list-style: none;
+    padding: 0;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+#listaNombres li {
+    padding: 5px;
+    background: #ddd;
+    margin: 3px 0;
+    border-radius: 3px;
+}
+
+#resultado {
+    width: 100%;
+    font-size: 28px;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 20px;
+}
